@@ -1,0 +1,106 @@
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:Arial,Helvetica,sans-serif;color:#555}.demo-ribbon{height:24px;background:#fff2cc;color:#765300;text-align:center;font-size:11px;font-weight:bold;letter-spacing:.5px;padding:6px;position:relative;z-index:5;border-bottom:1px solid #e3c66d}.login-header{height:118px;background:#f7f7f7;display:flex;align-items:center;justify-content:space-between;padding:0 4.5% 0 13.5%}.brand{display:flex;align-items:center;color:#1265a8;gap:12px}.brand-logo{width:300px;height:auto;max-height:72px;object-fit:contain;object-position:left center}.brand strong{display:block;font-family:Georgia,serif;font-size:22px;letter-spacing:1px}.brand small{display:block;color:#ed7e18;font-family:Georgia,serif;font-size:11px;letter-spacing:1px}.portal-label{font-size:20px;color:#888;margin-top:50px}.color-rule{height:7px;background:#1267a8}.color-rule span{display:block;width:62%;height:7px;background:#f58220}.login-scene{min-height:calc(100vh - 149px);background:url("assets/campus-background.jpg") center center/cover no-repeat;position:relative;padding:48px 0 70px 3.9%}.login-form{width:290px;color:white}.field{height:31px;background:white;display:flex;align-items:center;margin-bottom:16px;color:#777}.field span{width:31px;text-align:center;border-right:1px solid #ccc;font-size:13px}.field input{border:0;outline:0;padding:7px 9px;width:calc(100% - 31px);font-size:12px}.roles{display:flex;gap:12px;align-items:center;margin:-1px 0 19px;font-size:11px;color:white}.roles label{white-space:nowrap}.roles input{margin:0 3px 0 0;vertical-align:middle;accent-color:#fff}.forgot{display:block;color:white;text-align:right;font-size:10px;margin-top:-11px;margin-bottom:13px}.login-button{height:30px;width:100%;border:0;background:#f58220;color:white;font-weight:bold;cursor:pointer}.login-button:hover{background:#e77512}.login-error{font-size:12px;color:#fff;margin:8px 0;text-shadow:0 1px 3px #333}.demo-hint{font-size:11px;background:#ffffffd9;color:#34495e;padding:7px;margin-top:14px;width:max-content}.login-footer{position:absolute;bottom:17px;left:0;right:0;text-align:center;color:white;text-shadow:0 1px 3px #222;font-size:11px}.dashboard-page{background:#f5f5f5}.dashboard-ribbon{height:20px;font-size:10px;padding:4px}.topbar{height:54px;background:#24313e;color:#b9c6d3;display:flex;justify-content:space-between;align-items:center;padding:0 14px}.top-brand b{font-size:18px;color:#f6ad18}.top-brand b span{color:#e5eaf0}.top-brand small{display:block;font-size:9px;color:#9aabba}.top-actions{display:flex;align-items:center;font-size:12px}.notification{background:#e85d50;color:#fff;border-radius:10px;padding:2px 6px}.mini-avatar,.profile-avatar{border-radius:50%;background:#d9e0e8;display:block;object-fit:cover;object-position:center 28%;}.mini-avatar{width:32px;height:32px;margin:0 8px}.semester{height:44px;background:#8dce9d;color:white;padding:8px 14px;font-size:13px;width:215px}.semester small{display:block;font-size:9px;margin-left:30px}.dashboard-layout{display:grid;grid-template-columns:215px minmax(350px,1fr) 302px;min-height:calc(100vh - 118px)}.sidebar{background:#405b72;color:#b9c8d5;position:relative}.sidebar nav a{height:44px;padding:14px 12px;display:block;border-bottom:1px solid #ffffff0c;font-size:12px;font-weight:bold;white-space:nowrap}.sidebar nav a.active{background:#354f66;color:#fff;border-left:3px solid #e4c65a}.sidebar nav a span:last-child{float:right}.red-dot{display:inline-block;background:#f16c60;border-radius:50%;width:9px;height:9px;margin-left:18px}.collapse{position:absolute;bottom:8px;right:10px;background:#2e4355;color:#fff;border:0;padding:6px 12px}.main-content{background:#f7f7f7;min-width:0}.breadcrumb{height:34px;background:#fff;padding:10px 12px;font-size:11px;border-bottom:1px solid #ddd}.welcome{padding:13px 14px 8px;color:#666;font-size:12px}.welcome h1{font-size:21px;font-weight:400;color:#70b785;margin:0 0 5px}.student-name{font-size:14px;color:#999;margin:0 0 14px}.welcome p{margin:8px 0}.tabs{margin:6px 14px 0;border:1px solid #ccc;background:white}.tab-head{height:42px;background:#e8e8e8;display:flex;align-items:stretch;border-bottom:1px solid #ccc;overflow:auto}.tab-head button{border:0;border-right:1px solid #ddd;background:transparent;padding:0 12px;color:#425464;white-space:nowrap;font-size:11px;position:relative}.tab-head button.selected{background:white;border-top:2px solid #7c9bb4}.tab-head i{position:absolute;top:-7px;right:-4px;background:#ef6556;color:#fff;border-radius:10px;padding:2px 6px;font-style:normal}.empty-files{height:158px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:#777;font-size:11px}.file-icon{font-size:38px;color:#e5e7e9}.advert{height:20px;border:1px solid #ddd;background:white;margin:16px 14px;text-align:center;font-size:11px}.profile-panel{background:#f7f7f7;border-left:1px solid #d5d5d5;padding:16px 14px}.profile-heading{display:flex;align-items:center;gap:12px;font-size:12px;color:#777}.profile-avatar{width:54px;height:54px;font-size:24px;border:4px solid white}.profile-heading small{display:block;color:#999;margin-top:5px}.stats{height:76px;background:#50bdbc;color:white;display:grid;grid-template-columns:repeat(3,1fr);margin:15px 0 27px;text-align:center;align-items:center}.stats div+div{border-left:1px solid #ffffff66}.stats b{display:block;font-size:17px;font-weight:400}.stats small{font-size:11px}.about-title{font-size:9px;color:#999;border-bottom:1px solid #ccc;padding-bottom:14px}.about{padding:6px 16px 12px;font-size:10px;color:#999;line-height:1.6}.about p{margin:7px 0}.about b{font-weight:400;color:#666}.regular{color:#7cbe7b!important}.graduation-title{margin-top:4px}.hours{width:120px;height:120px;border:7px solid #f0f0f0;border-radius:50%;margin:20px auto;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#777}.hours strong{font-size:25px;font-weight:400}.hours small{font-size:11px}.hours span{font-size:9px}.panel-buttons{display:flex;margin-top:24px}.panel-buttons button{font-size:9px;border:0;padding:9px 7px;color:white;background:#67bd7d}.panel-buttons button+button{background:#2c4050;border-radius:0 18px 18px 0}.logout{display:block;margin:18px auto 0;border:1px solid #bbb;background:white;color:#526779;padding:7px 22px;cursor:pointer}@media(max-width:900px){.dashboard-layout{grid-template-columns:180px minmax(300px,1fr)}.profile-panel{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:12px}.sidebar nav a{font-size:11px}.semester{width:180px}}@media(max-width:600px){.login-header{padding:0 15px;height:90px}.brand strong{font-size:16px}.portal-label{font-size:14px}.login-scene{padding:35px 18px;min-height:calc(100vh - 121px);background-position:center}.login-form{width:min(290px,100%)}.dashboard-layout{display:block}.sidebar{max-height:260px;overflow:auto}.profile-panel{display:block}.top-actions{font-size:10px}.top-brand b{font-size:14px}}
+@media(max-width:600px){.brand-logo{width:235px;max-height:65px}}
+
+.nav-group{display:block}.nav-parent{width:100%;height:44px;padding:0 12px;text-align:left;border:0;border-bottom:1px solid #ffffff0c;background:transparent;color:#b9c8d5;font:700 12px Arial;cursor:pointer;white-space:nowrap}.nav-parent>span{float:right}.nav-parent:hover,.nav-group.open>.nav-parent{background:#354f66;color:#fff}.submenu{display:none;background:#344c62;padding:0}.nav-group.open .submenu{display:block}.submenu a{display:block;height:36px;padding:11px 12px 10px 48px;color:#d3dde5;text-decoration:none;font-size:11px;border-bottom:1px solid #ffffff0a;white-space:nowrap}.submenu a:before{content:"›";margin-left:-19px;margin-right:12px;color:#a9c1d2}.submenu a:hover,.submenu a.active{background:#2e4357;color:#fff}.nav-plain{height:44px;padding:14px 12px;display:block;color:#b9c8d5;text-decoration:none;border-bottom:1px solid #ffffff0c;font-size:12px;font-weight:bold}.nav-plain:hover{background:#354f66;color:#fff}.red-dot{float:none!important;margin-left:12px}.main-content h2{font-size:21px;font-weight:400;color:#666;margin:16px 14px 4px}.page-subtitle{margin:0 14px 22px;color:#999;font-size:12px}.export-button{margin:0 14px 18px;padding:7px 12px;background:#fff;border:1px solid #ccc;color:#666}.reference-page{display:block;width:calc(100% - 28px);height:auto;margin:8px 14px 20px;border:1px solid #ddd}.placeholder-panel{margin:18px 14px;padding:32px 20px;background:#fff;border:1px solid #ddd;color:#888;font-size:13px;min-height:130px}.sidebar-collapsed .dashboard-layout{grid-template-columns:0 minmax(350px,1fr) 302px}.sidebar-collapsed .sidebar{display:none}
+@media(max-width:900px){.sidebar-collapsed .dashboard-layout{grid-template-columns:minmax(300px,1fr)}}
+
+.grades-list{margin:8px 14px 24px;display:flex;flex-direction:column;gap:16px}
+.grade-course{min-height:68px;background:#e7e7e7;border:1px solid #d1d1d1;box-shadow:0 1px 1px #00000012;display:flex;align-items:center;padding:0 14px;color:#263746;font-size:12px;font-weight:700}
+@media(max-width:600px){.grade-course{min-height:58px;font-size:11px;padding:0 10px}}
+@media print{.sidebar,.profile-panel,.topbar,.semester,.demo-ribbon,.breadcrumb,.export-button{display:none!important}.dashboard-layout{display:block!important}.main-content{width:100%!important}.grades-list{gap:12px}.grade-course{break-inside:avoid}}
+
+.grades-list{margin:8px 14px 24px;display:flex;flex-direction:column;gap:16px}
+.grade-course-block{border:1px solid #d0d0d0;background:#fff}
+.grade-course-toggle{width:100%;min-height:66px;padding:0 14px;border:0;border-bottom:1px solid #d0d0d0;background:#e7e7e7;color:#263746;display:flex;align-items:center;justify-content:space-between;text-align:left;font-size:12px;font-weight:700;cursor:pointer}
+.grade-course-toggle:hover{background:#e2e2e2}.grade-chevron{font-size:18px;color:#73808a;font-weight:400}
+.grades-table-wrap{width:100%;overflow-x:auto}.grades-table{width:100%;border-collapse:collapse;table-layout:auto;color:#666;font-size:12px;text-align:center}
+.grades-table th,.grades-table td{border:1px solid #d6d6d6;padding:7px 8px;height:29px;white-space:nowrap}
+.grades-table th{height:43px;background:#e8e8e8;font-weight:700;color:#777}
+.grades-table tbody tr:nth-child(odd){background:#f0f0f0}.grades-table tbody tr:nth-child(even){background:#fff}
+.grades-table input{accent-color:#657f95}.grade-pending{padding:18px;color:#999;font-size:11px}
+@media(max-width:700px){.grades-table{min-width:850px}.grade-course-toggle{min-height:58px}}
+@media print{.sidebar,.profile-panel,.topbar,.semester,.demo-ribbon,.breadcrumb,.export-button{display:none!important}.dashboard-layout{display:block!important}.main-content{width:100%!important}.grade-course-block{break-inside:avoid}}
+
+
+/* Refined sidebar interactions */
+.sidebar{
+  background:linear-gradient(180deg,#3d5870 0%,#30495f 100%);
+  box-shadow:3px 0 14px rgba(24,42,58,.10);
+}
+.sidebar nav a,
+.nav-parent,
+.nav-plain{
+  position:relative;
+  overflow:hidden;
+  transition:background .22s ease,color .22s ease,padding-left .22s ease,
+             transform .22s ease,box-shadow .22s ease;
+}
+.sidebar nav a::after,
+.nav-parent::after,
+.nav-plain::after{
+  content:"";
+  position:absolute;
+  left:0;
+  top:0;
+  bottom:0;
+  width:3px;
+  background:#f3b64b;
+  transform:scaleY(0);
+  transform-origin:center;
+  transition:transform .22s ease;
+}
+.sidebar nav a:hover,
+.nav-parent:hover,
+.nav-plain:hover{
+  background:linear-gradient(90deg,rgba(255,255,255,.13),rgba(255,255,255,.035));
+  color:#fff;
+  padding-left:17px;
+}
+.sidebar nav a:hover::after,
+.nav-parent:hover::after,
+.nav-plain:hover::after,
+.sidebar nav a.active::after{
+  transform:scaleY(1);
+}
+.nav-parent>span{
+  transition:transform .25s ease,color .2s ease;
+}
+.nav-group.open>.nav-parent>span{
+  transform:rotate(180deg);
+  color:#f3c46d;
+}
+.nav-group.open>.nav-parent{
+  color:#fff;
+  background:rgba(16,35,51,.22);
+}
+.submenu{
+  display:block;
+  max-height:0;
+  overflow:hidden;
+  opacity:0;
+  transform:translateY(-5px);
+  transition:max-height .32s ease,opacity .24s ease,transform .24s ease;
+  background:rgba(20,39,55,.18);
+}
+.nav-group.open .submenu{
+  max-height:420px;
+  opacity:1;
+  transform:translateY(0);
+}
+.submenu a{
+  transition:background .2s ease,color .2s ease,padding-left .2s ease;
+}
+.submenu a:hover,
+.submenu a.active{
+  padding-left:54px;
+  background:rgba(17,35,51,.36);
+  color:#fff;
+}
+.nav-group.open>.nav-parent::after{
+  transform:scaleY(1);
+}
+@media (prefers-reduced-motion:reduce){
+  .sidebar nav a,.nav-parent,.nav-plain,.submenu,.nav-parent>span{
+    transition:none!important;
+  }
+}

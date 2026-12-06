@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Portal Demo — Sign in</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page">
+  <div class="demo-ribbon">STUDENT PORTAL • LOCAL PREVIEW</div>
+  <header class="login-header">
+    <div class="brand">
+      <img class="brand-logo" src="assets/delta-university-logo.png" alt="Delta University for Science and Technology">
+    </div>
+    <b class="portal-label">STUDENT PORTAL</b>
+  </header>
+  <div class="color-rule"><span></span></div>
+  <main class="login-scene">
+    <form class="login-form" id="loginForm">
+      <label class="field"><span>♟</span><input id="username" autocomplete="off" placeholder="User Name" required></label>
+      <div class="roles">
+        <label><input type="radio" name="role" checked> Student</label>
+        <label><input type="radio" name="role"> Graduate</label>
+        <label><input type="radio" name="role"> Parent</label>
+        <label><input type="radio" name="role"> Staff</label>
+      </div>
+      <label class="field"><span>✱</span><input id="password" type="password" placeholder="Password" required></label>
+      <a class="forgot" href="#" id="forgotLink">Forget your password?</a>
+      <button class="login-button" type="submit">Login</button>
+      <p class="login-error" id="loginError" role="alert"></p>
+      <p class="demo-hint">Local demonstration login</p>
+    </form>
+    <footer class="login-footer">Independent interface demonstration · No credentials are sent or stored</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
