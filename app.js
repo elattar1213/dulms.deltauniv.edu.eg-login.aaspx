@@ -6,7 +6,7 @@ document.querySelectorAll(".nav-parent").forEach(button=>button.addEventListener
 const pageContent=document.getElementById("pageContent"),crumb=document.getElementById("crumb");
 const grades=[
 {code:"GEN002",name:"English Language I",rows:[
-["Assignment","Matching","5","","","","1"],["Assignment","match","5","","","","1"],["quiz","quiz","15","15","100%","","1"],["Midterm","Midterm","20","17","85%","","1"]]},
+["Assignment","Matching","5","","","","1"],["Assignment","match","5","","","","1"],["Assignment","Classy Work","40","40","100%","","1"],["quiz","quiz","15","15","100%","","1"],["Midterm","Midterm","20","19","95%","","1"]]},
 {code:"BA500M",name:"Basics of Mathematics",rows:[
 ["Assignment","Report 1","5","","","","1"],["Assignment","Report no 2","15","","","","1"],["Assignment","Report no 1 & 2","15","","","","1"],["Quiz","Quiz_7","10","","","","1"],["Quiz","Quiz_18","20","","","","1"],["Quiz","Quiz_23","10","","","","Not Start Attempt Never"],["Quiz","Quiz_26","10","","","","Not Start Attempt Never"],["quiz 1","quiz 1","10","6.67","66.7%","","1"],["midterm","midterm","20","15","75%","","1"]]},
 {code:"BA113",name:"Linear Algebra",rows:[
